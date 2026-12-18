@@ -2,7 +2,7 @@
 
 ## What it does
 
-Pick a city and a number of days, and see the forecast for my truck.
+Pick 1 of the 3 cities (Greensboro, Charlotte, or Charleston) where services Juicy Remedies is offered and a number of days, and see the forecast for my truck.
 
 ## What each input changes
 
