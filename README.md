@@ -2,7 +2,7 @@
 
 ## What it does
 
-Pick 1 of the 3 cities (Greensboro, Charlotte, or Charleston) where services Juicy Remedies is offered and a number of days, and see the forecast for my truck.
+Decide where to park my truck. Pick from 3 cities (Greensboro, Charlotte, or Charleston) where `A Truckload of Juicy Remedies` is offered to see the week's forecast. Add the number of days from 1 to 16 to see the date, high temperature, and chance of rain.
 
 ## What each input changes
 
